@@ -1,18 +1,67 @@
-# 💫 About Me:
-🔭 I'm currently working on: My final-year project, the "Hybrid NLP and LLM-Based Automated Answer Evaluation System" (AI Examiner).👯 I'm looking to collaborate on: Projects related to Full-Stack development, backend systems using Java (Spring Boot) or FastAPI, and advanced AI implementations like RAG and Computer Vision.🤝 I'm looking for help with: Exploring best practices in System Design and DevOps, as I am currently focusing on mastering these areas.🌱 I'm currently learning: Advanced concepts in LLMs, vector databases like FAISS, and scaling backend architectures.💬 Ask me about: My experience with the MERN stack, building YOLOv8-based detection systems, or my work on the MedBOT and BabySentinel projects.  ⚡ Fun fact: I maintain a daily fitness routine and am an active weightlifter, which keeps me balanced while I dive deep into code!
+# Hi, I'm Karanam Gyana Praneeth
 
+**Computer Science Engineer · AI/ML, Generative AI & AWS Cloud**
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:praneeth301075@gmail.com) 
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=praneeth-20&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=praneeth-20&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=praneeth-20&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-praneeth--20.github.io%2Fkgp-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=06060c)](https://praneeth-20.github.io/kgp/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gpraneethk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gpraneethk)
+[![Email](https://img.shields.io/badge/Email-gpraneeth.karanam%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gpraneeth.karanam@gmail.com)
 
 ---
-[![](https://komarev.com/ghpvc/?username=praneeth-20&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About Me
+
+- 🎓 **B.Tech in Computer Science & Engineering** (2022–2026) from **Vellore Institute of Technology (VIT), Amaravati** — CGPA: **8.36 / 10**
+- 🤖 Focused on **RAG pipelines** (`LangChain`, `FAISS`, `Ragas`), **multi-agent systems** (`LangGraph`, `PostgreSQL`), and **computer vision** (`YOLOv8`, `OpenCV`)
+- ☁️ Building cloud-backed applications on **AWS** (`EC2`, `S3`, `Lambda`, `RDS`) and certified in **Azure AI Fundamentals (AI-900)**
+- 🏋️ Off the keyboard: Consistent strength training & weightlifting
+
+---
+
+### Featured Projects
+
+| Project | Overview | Tech Stack |
+| :--- | :--- | :--- |
+| **MedBOT** | Medical RAG chatbot indexing 60+ medical articles in FAISS with HuggingFace embeddings & Groq; evaluated with Ragas (**96% faithfulness**) | `Python` `LangChain` `FAISS` `HuggingFace` `Groq` `Streamlit` |
+| **Smart Traffic Management AI** | Real-time vehicle detection with YOLOv8 (**88% accuracy**), RL-based adaptive traffic signal controller, and emergency vehicle priority | `Python` `YOLOv8` `Reinforcement Learning` `OpenCV` |
+| **Agentic AI Travel Planning System** | Multi-agent LangGraph system coordinating flight lookup (AviationStack), hotel research (Tavily), and itineraries with PostgreSQL checkpointing | `Python` `LangGraph` `LLMs` `PostgreSQL` `Tavily` `Streamlit` |
+
+---
+
+### Tech Stack
+
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**AI / ML & Cloud**
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000000)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
+
+**Developer Tools**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+### Certifications
+
+- **Microsoft Certified:** Azure AI Fundamentals (AI-900)
+- **AWS Academy Graduate:** Cloud Architecting — Amazon Web Services
+- **AWS Academy Graduate:** Cloud Foundations — Amazon Web Services
+
+---
+
+### GitHub Activity
+
+<p align="left">
+  <img src="https://github-readme-stats.shion.dev/api?username=praneeth-20&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=praneeth-20&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=praneeth-20&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
+</p>
